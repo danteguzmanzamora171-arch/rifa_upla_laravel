@@ -1,0 +1,1 @@
+<?php return ['user'=>env('RIFA_USER','userupla'),'password_hash'=>env('RIFA_PASSWORD_HASH','$2y$12$oauM94WYddsuk9OZkzeX/.N0ORGbfyLkrx3HZd9gFTk1jn44XvWq2'),'price'=>2000];

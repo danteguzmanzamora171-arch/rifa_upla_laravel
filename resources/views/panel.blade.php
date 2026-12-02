@@ -1,0 +1,4 @@
+@extends('layout')
+@section('content')
+<h1>Panel principal</h1><div class="grid"><article class="card"><h2>Reserva de números</h2><a class="button" href="/rifa">Abrir</a></article><article class="card"><h2>Buscar participantes</h2><a class="button" href="/buscar">Abrir</a></article><article class="card"><h2>Premios</h2><a class="button" href="/premios">Abrir</a></article><article class="card"><h2>Subir comprobante</h2><a class="button" href="/subir">Abrir</a></article><article class="card"><h2>Archivos</h2><a class="button" href="/archivos">Abrir</a></article></div><section class="card">API REST protegida con JWT · /api/</section>
+@endsection

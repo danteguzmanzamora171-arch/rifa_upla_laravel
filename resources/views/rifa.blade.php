@@ -1,0 +1,4 @@
+@extends('layout')
+@section('content')
+<h1>Selecciona tus números</h1>@php($mine=collect($reservas)->where('owner',$owner)->pluck('numero')->all())<div class="grid"><div class="card">Reservados: {{ count($mine) }}</div><div class="card">Precio: $2.000</div><div class="card">Total: ${{ number_format(count($mine)*2000,0,',','.') }}</div></div><p>Verde: disponible · Azul: tu reserva · Gris: ocupado</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:8px">@for($n=1;$n<=100;$n++) @php($own=in_array($n,$mine)) @php($busy=in_array($n,$ocupados)||in_array($n,array_column($reservas,'numero'))) <form method="post">@csrf<input type="hidden" name="numero" value="{{ $n }}"><input type="hidden" name="accion" value="{{ $own?'quitar':'agregar' }}"><button style="width:100%;background:{{ $own?'#2563eb':($busy?'#64748b':'#15803d') }}" @disabled($busy&&!$own)>{{ $n }}</button></form>@endfor</div>
+@endsection

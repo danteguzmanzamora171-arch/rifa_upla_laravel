@@ -1,0 +1,4 @@
+@extends('layout')
+@section('content')
+<h1>Buscar participantes</h1><div class="card"><form method="get">@foreach(['nombre','apellido','ciudad'] as $f)<label>{{ ucfirst($f) }}<input name="{{ $f }}" value="{{ request($f) }}" required></label>@endforeach<label>Categoría<select name="categoria">@foreach(['Grupo A','Grupo B','Grupo C'] as $g)<option @selected(request('categoria')===$g)>{{ $g }}</option>@endforeach</select></label><button name="buscar" value="1">Buscar</button></form></div>@if($found!==null)<div class="alert {{ $found?'success':'' }}">{{ $found?'Participante encontrado':'Participante no encontrado' }}</div>@endif
+@endsection

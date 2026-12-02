@@ -1,0 +1,6 @@
+/vendor
+/.env
+/storage/app/private/comprobantes/*
+/storage/framework/sessions/*
+/storage/logs/*
+respuesta.json

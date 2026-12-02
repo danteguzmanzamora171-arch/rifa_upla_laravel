@@ -1,0 +1,4 @@
+@extends('layout')
+@section('content')
+<h1>Premios de la rifa</h1><div class="grid"><article class="card"><img style="width:100%;height:180px;object-fit:contain" src="{{ asset('assets/premios/auto.jpg') }}"><h2>Auto</h2></article><article class="card"><img style="width:100%;height:180px;object-fit:contain" src="{{ asset('assets/premios/bicicleta.jpg') }}"><h2>Bicicleta</h2></article><article class="card"><img style="width:100%;height:180px;object-fit:contain" src="{{ asset('assets/premios/guantes-boxeo.jpg') }}"><h2>Guantes de boxeo</h2></article><article class="card"><img style="width:100%;height:180px;object-fit:contain" src="{{ asset('assets/premios/iphone.jpg') }}"><h2>iPhone</h2></article><article class="card"><img style="width:100%;height:180px;object-fit:contain" src="{{ asset('assets/premios/playstation-5.jpg') }}"><h2>PlayStation 5</h2></article></div>
+@endsection
